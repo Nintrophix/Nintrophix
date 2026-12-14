@@ -1,97 +1,67 @@
 <p align="center">
-  <img alt="Krithiv Shankar, now showing on channel Nintrophix" src="assets/cn/header.svg" width="100%">
+  <img alt="Krithiv Shankar: I build software that sees, listens and teaches. A contour map with projects marked as summits." src="assets/topo/header.svg" width="100%">
 </p>
 
-### Previously on *Krithiv Shankar*...
+<p align="center">
+  <sub>CURRENTLY</sub> interning at <b>Irontronics</b> &nbsp;·&nbsp; <sub>LEARNING</sub> <i>Machine Learning A-Z</i> &nbsp;·&nbsp; <sub>BASE CAMP</sub> SRM IST, Chennai
+</p>
 
-A B.Tech CSE student at **SRM IST, Ramapuram** (CGPA **8.88**) who spends the summer as an intern at **Irontronics** teaching a camera to measure metal parts to the millimetre, is a core member at **Logic Play**, and is working through *Machine Learning A-Z* on the side.
+<p align="center">
+  <img alt="Elevation profile from Class 10 in 2022 through SRM IST, Irontronics, Friday, Debug Odyssey, Lost and Found Hub and Logic Play" src="assets/topo/profile.svg" width="100%">
+</p>
 
+### Survey plates
+
+<table>
+<tr>
+<td width="50%" valign="top"><img alt="Plate 01: Irontronics, summer intern. Camera-based measurement of metal parts to the millimetre." src="assets/topo/plate-irontronics.svg" width="100%"></td>
+<td width="50%" valign="top"><img alt="Plate 02: Logic Play, core member. Features, algorithms and logic systems for club projects." src="assets/topo/plate-logicplay.svg" width="100%"></td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Nintrophix/Friday"><img alt="Plate 03: Friday, a voice-controlled desktop assistant" src="assets/topo/plate-friday.svg" width="100%"></a>
+<p align="center"><a href="https://github.com/Nintrophix/Friday">source</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://bug-labs-beta-pink.vercel.app/"><img alt="Plate 04: Debug Odyssey, a story-driven Ed-Tech platform for fixing compiler errors" src="assets/topo/plate-debugodyssey.svg" width="100%"></a>
+<p align="center"><a href="https://bug-labs-beta-pink.vercel.app/">live</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://lost-found-hub-4grb.onrender.com/"><img alt="Plate 05: Lost and Found Hub, a campus portal with real-time chat" src="assets/topo/plate-lostfound.svg" width="100%"></a>
+<p align="center"><a href="https://lost-found-hub-4grb.onrender.com/">live</a> · <a href="https://github.com/Nintrophix/Lost-Found-Hub">source</a></p>
+</td>
+<td width="50%" valign="top"><img alt="Plate 06: Hackathons. Finalist at Celestia 2.0, AuthenSight at Sensora 2.0, Adobe University Hackathon 2026." src="assets/topo/plate-hackathons.svg" width="100%"></td>
+</tr>
+</table>
+
+<p align="center">
+  <img alt="Field kit: Python, JavaScript, TypeScript, C, Rust, SQL; FastAPI, Django, Flask, Node.js, Express, React; NumPy, Pandas, Scikit-learn, OpenCV; PostgreSQL, Supabase; Docker, Git, Vercel, Render and more" src="assets/topo/kit.svg" width="100%">
+</p>
+
+<p align="center">
+  <img alt="Contribution graph for the last year, drawn as a contour map" src="assets/topo/contributions.svg" width="100%">
+</p>
+
+<details>
+<summary><b>Field notes</b>: certifications and off-trail work</summary>
 <br>
-
-## Now Airing: Experience
-
-<table>
-<tr>
-<td width="50%" valign="top"><img alt="Episode 01: Irontronics, Summer Intern" src="assets/cn/ep-irontronics.svg" width="100%"></td>
-<td width="50%" valign="top"><img alt="Episode 02: Logic Play, Core Member" src="assets/cn/ep-logicplay.svg" width="100%"></td>
-</tr>
-</table>
-
-## Episode Guide: Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Nintrophix/Friday"><img alt="Episode 03: Friday, voice-controlled desktop assistant" src="assets/cn/ep-friday.svg" width="100%"></a>
-<p align="center"><a href="https://github.com/Nintrophix/Friday"><b>Source</b></a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://bug-labs-beta-pink.vercel.app/"><img alt="Episode 04: Debug Odyssey, story-driven debugging Ed-Tech platform" src="assets/cn/ep-debugodyssey.svg" width="100%"></a>
-<p align="center"><a href="https://bug-labs-beta-pink.vercel.app/"><b>Watch live</b></a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://lost-found-hub-4grb.onrender.com/"><img alt="Episode 05: Lost and Found Hub, campus lost and found portal" src="assets/cn/ep-lostfound.svg" width="100%"></a>
-<p align="center"><a href="https://lost-found-hub-4grb.onrender.com/"><b>Watch live</b></a> · <a href="https://github.com/Nintrophix/Lost-Found-Hub"><b>Source</b></a></p>
-</td>
-<td width="50%" valign="middle" align="center">
-<h3>Coming up next...</h3>
-<p>Freelance websites built to order,<br>event posters for official events,<br>and community outreach with <b>Green Global</b>.</p>
-<p><sub>Stay tuned.</sub></p>
-</td>
-</tr>
-</table>
-
-<p align="center">
-  <img alt="The Powerpuff Formula: languages, frameworks, libraries and tools" src="assets/cn/skills.svg" width="100%">
-</p>
-
-## Adventure Log: Contributions
-
-<p align="center">
-  <img alt="Contribution graph with Finn and Jake walking across the Land of Ooo" src="assets/cn/contributions.svg" width="100%">
-</p>
-
-## Special Episodes: Hackathons
-
-| Event | What went down |
-|:--|:--|
-| **Celestia 2.0** | **Finalist** with Debug Odyssey, teaching debugging to beginners (Ed-Tech) |
-| **Sensora 2.0** | Built **AuthenSight** for intelligent document verification and fraud detection |
-| **Adobe University Hackathon 2026** | Took part in the Brand Visibility case-study round |
-
-<p align="center">
-  <img alt="Origin Story: education, with Gumball and Darwin" src="assets/cn/education.svg" width="100%">
-</p>
-
-| Where | What | When |
-|:--|:--|:--:|
-| **SRM IST, Ramapuram** | B.Tech, Computer Science & Engineering · CGPA **8.88/10** | 2024 to present |
-| **Chinmaya Vidyalaya** | Class 12 Boards · **82.8%** | 2022 to 2024 |
-| **PCFL-KFI Pathashaala** | Class 10 Boards · **88.8%** | 2020 to 2022 |
-
-## Power-ups: Certifications
 
 - **Computer Communications and Networks**, Saylor
-- **Machine Learning A-Z: ML, DL, AI with AWS, Python & R**, Kirill Eremenko *(in progress, 2026)*
-
-## Off-Air
-
-- **Freelance web developer**: custom websites for multiple clients
-- **Poster designer**: posters and promo creatives for official events across organisations
+- **Machine Learning A-Z: ML, DL, AI with AWS, Python & R**, Kirill Eremenko *(in progress)*
+- **Freelance web developer**: custom websites built to order for multiple clients
+- **Poster designer**: posters and promo creatives for official events
 - **NGO volunteer** with Green Global, on community activities and outreach
 
-<br>
+</details>
 
 <p align="center">
-  <img alt="We'll be right back" src="assets/cn/footer.svg" width="100%">
+  <img alt="End of survey. Thanks for walking the trail." src="assets/topo/footer.svg" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://krithivshankar.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-ffd400?style=for-the-badge&labelColor=111111&logo=vercel&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/krithiv-shankar"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-ff3ea5?style=for-the-badge&labelColor=111111&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:krithiv.shankar@gmail.com"><img alt="Email" src="https://img.shields.io/badge/email-57b8ff?style=for-the-badge&labelColor=111111&logo=gmail&logoColor=white"></a>
+  <a href="https://krithivshankar.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-8f9e84?style=flat-square&labelColor=1b1e1c&logo=vercel&logoColor=e4dccb"></a>
+  <a href="https://www.linkedin.com/in/krithiv-shankar"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-7f93a3?style=flat-square&labelColor=1b1e1c&logo=linkedin&logoColor=e4dccb"></a>
+  <a href="mailto:krithiv.shankar@gmail.com"><img alt="Email" src="https://img.shields.io/badge/email-b5806a?style=flat-square&labelColor=1b1e1c&logo=gmail&logoColor=e4dccb"></a>
 </p>
-
-<p align="center"><sub>Cartoon Network characters appear as simplified fan art, a non-commercial homage. All rights belong to their owners.</sub></p>
